@@ -3,7 +3,8 @@
 
 .header {
   min-height: 100vh;
-  background-color: #dce5f2; 
+  background-color: #dce5f2;
+  background-image: url('/images/image1.png');
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -66,7 +67,9 @@
     opacity: 0;
     transform: translateX(8px);
     pointer-events: none;
-    transition: opacity 0.3s ease, transform 0.3s ease;
+    transition:
+      opacity 0.3s ease,
+      transform 0.3s ease;
 
     @include on-desktop {
       display: inline-block;
@@ -94,7 +97,7 @@
     display: block;
     width: 18px;
     height: 2px;
-    background-color: currentColor;
+    background-color: currentcolor;
     border-radius: 2px;
     transition: width 0.3s ease;
   }

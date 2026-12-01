@@ -29,9 +29,15 @@
     "stylelint-config-standard-scss": "^14.0.0",
     "vite": "^6.0.7"
   },
-  "browserslist": ["defaults", "supports css-cascade-layers"],
+  "browserslist": [
+    "defaults",
+    "supports css-cascade-layers"
+  ],
   "lint-staged": {
-    "*.scss": ["stylelint --fix", "prettier --write"],
+    "*.scss": [
+      "stylelint --fix",
+      "prettier --write"
+    ],
     "*.{pug,js,json,md,yml}": "prettier --write"
   }
 }

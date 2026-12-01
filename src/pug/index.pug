@@ -1,0 +1,273 @@
+doctype html
+html.page(lang='en')
+  head
+    meta(charset='UTF-8')
+    meta(name='viewport', content='width=device-width, initial-scale=1.0')
+    title Bose — The world shades. Your music shines.
+    link(rel='preconnect', href='https://fonts.googleapis.com')
+    link(rel='preconnect', href='https://fonts.gstatic.com', crossorigin)
+    link(rel='stylesheet', href='https://googleapis.com')
+    link(rel='stylesheet', href='/src/styles/main.scss')
+
+  body.page__body
+    header#home.header
+      .container.header__inner
+        .header__top
+          a.header__logo(href='#home', aria-label='Bose home')
+            svg(width='126', height='16', viewBox='0 0 126 16', fill='currentColor')
+              text(
+                x='0',
+                y='14',
+                font-family='Inter, sans-serif',
+                font-weight='800',
+                font-style='italic',
+                font-size='16',
+                letter-spacing='2'
+              ) BOSE
+
+          .header__actions
+            a.header__phone(href='tel:+12345555555', aria-label='Call +1 234 555-55-55')
+              span.header__phone-number +1 234 555-55-55
+              svg.header__icon(
+                width='24',
+                height='24',
+                viewBox='0 0 24 24',
+                fill='none',
+                stroke='currentColor',
+                stroke-width='2'
+              )
+                path(
+                  d='M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z'
+                )
+
+            a.header__burger(href='#menu', aria-label='Open navigation menu')
+              span.header__burger-line
+              span.header__burger-line
+              span.header__burger-line
+
+        .hero
+          svg.hero__waves(
+            width='64',
+            height='76',
+            viewBox='0 0 64 76',
+            fill='currentColor',
+            aria-hidden='true'
+          )
+            rect(x='0', y='34', width='3', height='8', rx='1.5')
+            rect(x='6', y='28', width='3', height='20', rx='1.5')
+            rect(x='12', y='20', width='3', height='36', rx='1.5')
+            rect(x='18', y='10', width='3', height='56', rx='1.5')
+            rect(x='24', y='0', width='3', height='76', rx='1.5')
+            rect(x='30', y='14', width='3', height='48', rx='1.5')
+            rect(x='36', y='24', width='3', height='28', rx='1.5')
+            rect(x='42', y='18', width='3', height='40', rx='1.5')
+            rect(x='48', y='28', width='3', height='20', rx='1.5')
+            rect(x='54', y='34', width='3', height='8', rx='1.5')
+
+          h1.hero__title
+            | The world shades.
+            br
+            | Your music shines.
+
+    aside#menu.menu
+      .container.menu__inner
+        .menu__top
+          a.menu__logo(href='#home', aria-label='Bose home')
+            svg(width='126', height='16', viewBox='0 0 126 16', fill='currentColor')
+              text(
+                x='0',
+                y='14',
+                font-family='Inter, sans-serif',
+                font-weight='800',
+                font-style='italic',
+                font-size='16',
+                letter-spacing='2'
+              ) BOSE
+
+          a.menu__close(href='#', aria-label='Close navigation menu')
+            svg(
+              width='24',
+              height='24',
+              viewBox='0 0 24 24',
+              fill='none',
+              stroke='currentColor',
+              stroke-width='2'
+            )
+              path(d='M18 6L6 18M6 6l12 12')
+
+        nav.nav.menu__nav(aria-label='Main navigation')
+          ul.nav__list
+            li.nav__item
+              a.nav__link(href='#home') Home
+            li.nav__item
+              a.nav__link(href='#recommended') Recommended
+            li.nav__item
+              a.nav__link(href='#categories') Categories
+            li.nav__item
+              a.nav__link(href='#benefits') How to buy
+            li.nav__item
+              a.nav__link(href='#contacts') Contacts
+
+        .menu__contacts
+          a.menu__phone(href='tel:+12345555555') +1 234 555-55-55
+          a.menu__call-link(href='tel:+12345555555') Call to order
+
+    main.main
+      section#recommended.recommended
+        .container
+          h2.section-title Recommended
+
+          .recommended__products
+            article.product-card
+              .product-card__photo-wrapper
+                img.product-card__photo(
+                  src='/images/image2.png',
+                  alt='Bose portable Smart speaker',
+                  loading='lazy'
+                )
+              h3.product-card__title Bose portable Smart speaker
+              p.product-card__category Smart home
+              p.product-card__price $ 399.00
+
+            article.product-card
+              .product-card__photo-wrapper
+                img.product-card__photo(
+                  src='/images/image3.png',
+                  alt='SoundLink Flex Bluetooth speaker',
+                  loading='lazy'
+                )
+              h3.product-card__title SoundLink Flex Bluetooth speaker
+              p.product-card__category Portable bluetooth
+              p.product-card__price $ 149.00
+
+            article.product-card
+              .product-card__photo-wrapper
+                img.product-card__photo(
+                  src='/images/image4.png',
+                  alt='SoundLink Color Bluetooth speaker II',
+                  loading='lazy'
+                )
+              h3.product-card__title SoundLink Color Bluetooth speaker II
+              p.product-card__category Portable bluetooth
+              p.product-card__price $ 129.00
+
+      section#categories.categories
+        .container
+          h2.section-title
+            | Browse Bose
+            br
+            | products by category
+
+          .categories__wrapper
+            article.category
+              .category__photos
+                a.category__link.category__link--wide(href='#')
+                  img.category__photo(
+                    src='/images/image5.jpg',
+                    alt='Headphones & earbuds',
+                    loading='lazy'
+                  )
+                a.category__link.category__link--square(href='#')
+                  img.category__photo(
+                    src='/images/image6.png',
+                    alt='Headphones & earbuds',
+                    loading='lazy'
+                  )
+              h3.category__title Headphones &amp; earbuds
+
+            article.category
+              .category__photos
+                a.category__link.category__link--wide(href='#')
+                  img.category__photo(src='/images/image7.png', alt='Speakers', loading='lazy')
+                a.category__link.category__link--square(href='#')
+                  img.category__photo(src='/images/image8.png', alt='Speakers', loading='lazy')
+              h3.category__title Speakers
+
+            article.category
+              .category__photos
+                a.category__link.category__link--square(href='#')
+                  img.category__photo(
+                    src='/images/image9.png',
+                    alt='Audio sunglasses',
+                    loading='lazy'
+                  )
+                a.category__link.category__link--wide(href='#')
+                  img.category__photo(
+                    src='/images/image10.jpg',
+                    alt='Audio sunglasses',
+                    loading='lazy'
+                  )
+              h3.category__title Audio sunglasses
+
+          .categories__button-wrapper
+            a.button(href='#') View all
+
+      section#benefits.benefits
+        .container.benefits__inner
+          h2.section-title.section-title--align-left.benefits__title
+            | Why buy direct
+            br
+            | from Bose
+
+          .benefits__content
+            ul.benefits__list
+              li.benefits__item Free 2-day shipping and returns
+              li.benefits__item 90-day risk-free trial
+              li.benefits__item World class customer service
+              li.benefits__item My Bose account management
+
+            p.benefits__description
+              | A great product is more than what’s in the box. It’s a promise of premium
+              | performance, world-class support, and everything you expect from a trusted
+              | brand. It’s just one of many reasons why you’ll shop with confidence on
+              | Bose.com.
+
+      section#contacts.contacts
+        .container
+          h2.section-title Contact us
+
+          .contacts__inner
+            form.contacts__form(action='#', method='post')
+              label.visually-hidden(for='contact-name') Name
+              input#contact-name.field(type='text', name='name', placeholder='Name', required)
+
+              label.visually-hidden(for='contact-email') Email
+              input#contact-email.field(type='email', name='email', placeholder='Email', required)
+
+              label.visually-hidden(for='contact-message') Message
+              textarea#contact-message.field.field--textarea(
+                name='message',
+                placeholder='Message',
+                required
+              )
+
+              button.button.contacts__submit(type='submit') Send
+
+            .contacts__info
+              .contacts__item
+                p.contacts__label Phone
+                a.contacts__value(href='tel:+12345555555') +1 234 5555-55-55
+
+              .contacts__item
+                p.contacts__label Email
+                a.contacts__value(href='mailto:hello@miami.com') hello@miami.com
+
+              .contacts__item
+                p.contacts__label Address
+                a.contacts__value(
+                  href='https://google.com',
+                  target='_blank',
+                  rel='noopener noreferrer'
+                )
+                  | 400 first ave.
+                  br
+                  | suite 700
+                  br
+                  | Minneapolis, MN 55401
+
+    footer.footer
+      img.footer__image(
+        src='/images/image11.jpg',
+        alt='Woman enjoying music with Bose earbuds',
+        loading='lazy'
+      )

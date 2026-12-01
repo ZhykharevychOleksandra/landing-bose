@@ -1,26 +1,26 @@
-$font-family-base: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-
-$color-text-main: #292929;        // Основной темно-серый текст, заголовки, фон кнопок
-$color-text-muted: #9393A3;       // Placeholder в полях ввода
-$color-text-label: #7E7E83;       // Подписи над контактами (Phone, Email, Address)
-$color-bg-main: #FFFFFF;          // Основной фон страницы
-$color-bg-menu: #E8EFF9;          // Фон открытого меню-оверлея
-$color-bg-input: #F8F8FA;         // Фон полей формы
-$color-border-input: #D5D7DE;     // Рамка инпутов при наведении (hover)
-$color-border-active: #292929;    // Рамка инпутов при фокусе (focus)
-$color-btn-pressed: #111111;      // Цвет кнопки при нажатии (active)
+$font-family-base:
+  'Inter',
+  -apple-system,
+  blinkmacsystemfont,
+  sans-serif;
+$color-text-main: #292929; // Основной темно-серый текст, заголовки, фон кнопок
+$color-text-muted: #9393a3; // Placeholder в полях ввода
+$color-text-label: #7e7e83; // Подписи над контактами (Phone, Email, Address)
+$color-bg-main: #fff; // Основной фон страницы
+$color-bg-menu: #e8eff9; // Фон открытого меню-оверлея
+$color-bg-input: #f8f8fa; // Фон полей формы
+$color-border-input: #d5d7de; // Рамка инпутов при наведении (hover)
+$color-border-active: #292929; // Рамка инпутов при фокусе (focus)
+$color-btn-pressed: #111; // Цвет кнопки при нажатии (active)
 
 $breakpoint-tablet: 744px;
 $breakpoint-desktop: 1260px;
-
 $grid-columns-mobile: 2;
 $grid-columns-tablet: 6;
 $grid-columns-desktop: 12;
-
 $grid-gutter-mobile: 20px;
 $grid-gutter-tablet: 24px;
 $grid-gutter-desktop: 24px;
-
 $container-padding-mobile: 20px;
 $container-padding-tablet: 72px;
 $container-padding-desktop: 120px;

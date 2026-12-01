@@ -1,0 +1,47 @@
+.product-card {
+  display: flex;
+  flex-direction: column;
+
+  &__photo-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 32px;
+    overflow: hidden;
+  }
+
+  &__photo {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    transition: transform 0.3s;
+
+    &:hover {
+      transform: scale(1.05);
+    }
+  }
+
+  &__title {
+    margin: 0 0 8px;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 1.4;
+    color: #292929;
+  }
+
+  &__category {
+    margin: 0 0 12px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.4;
+    color: #292929;
+  }
+
+  &__price {
+    margin: 0;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 1.4;
+    color: #292929;
+  }
+}
