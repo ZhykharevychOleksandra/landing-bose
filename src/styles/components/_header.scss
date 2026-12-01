@@ -1,0 +1,113 @@
+@use '../utils/variables' as *;
+@use '../utils/mixins' as *;
+
+.header {
+  min-height: 100vh;
+  background-color: #dce5f2; 
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  &__inner {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 100vh;
+    padding-top: 24px;
+    padding-bottom: 40px;
+
+    @include on-tablet {
+      padding-top: 32px;
+      padding-bottom: 64px;
+    }
+  }
+
+  &__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__logo {
+    display: inline-flex;
+    align-items: center;
+    color: var(--color-text-main);
+    transition: transform 0.3s ease;
+
+    &:hover {
+      transform: scale(1.03);
+    }
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+
+    @include on-tablet {
+      gap: 32px;
+    }
+  }
+
+  &__phone {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--color-text-main);
+  }
+
+  &__phone-number {
+    display: none;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.33;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    opacity: 0;
+    transform: translateX(8px);
+    pointer-events: none;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+
+    @include on-desktop {
+      display: inline-block;
+    }
+  }
+
+  &__phone:hover &__phone-number,
+  &__phone:focus-visible &__phone-number {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+  &__burger {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 4px;
+    width: 24px;
+    height: 24px;
+    color: var(--color-text-main);
+  }
+
+  &__burger-line {
+    display: block;
+    width: 18px;
+    height: 2px;
+    background-color: currentColor;
+    border-radius: 2px;
+    transition: width 0.3s ease;
+  }
+
+  &__burger:hover &__burger-line:nth-child(1) {
+    width: 12px;
+  }
+
+  &__burger:hover &__burger-line:nth-child(2) {
+    width: 18px;
+  }
+
+  &__burger:hover &__burger-line:nth-child(3) {
+    width: 8px;
+  }
+}

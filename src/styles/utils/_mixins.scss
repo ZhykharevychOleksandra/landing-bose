@@ -1,0 +1,29 @@
+@use 'variables' as *;
+
+@mixin on-tablet {
+  @media (min-width: $breakpoint-tablet) {
+    @content;
+  }
+}
+
+@mixin on-desktop {
+  @media (min-width: $breakpoint-desktop) {
+    @content;
+  }
+}
+
+@mixin page-grid {
+  display: grid;
+  grid-template-columns: repeat($grid-columns-mobile, 1fr);
+  column-gap: $grid-gutter-mobile;
+
+  @include on-tablet {
+    grid-template-columns: repeat($grid-columns-tablet, 1fr);
+    column-gap: $grid-gutter-tablet;
+  }
+
+  @include on-desktop {
+    grid-template-columns: repeat($grid-columns-desktop, 1fr);
+    column-gap: $grid-gutter-desktop;
+  }
+}

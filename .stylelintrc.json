@@ -1,0 +1,26 @@
+{
+  "extends": "stylelint-config-standard-scss",
+  "rules": {
+    "selector-class-pattern": [
+      "^(?:(?:l|u)-)?[a-z0-9]+(?:-[a-z0-9]+)*(?:__[a-z0-9]+(?:-[a-z0-9]+)*)?(?:--[a-z0-9]+(?:-[a-z0-9]+)*)?$",
+      {
+        "message": "Очікується BEM: block, block__element, block--modifier (префікси l-/u- для layout/utilities)"
+      }
+    ],
+    "selector-max-id": 0,
+    "declaration-no-important": true,
+    "max-nesting-depth": [3, { "ignoreAtRules": ["layer", "include", "media"] }],
+    "selector-max-type": [0, { "ignore": ["child", "descendant", "compounded"] }],
+    "media-feature-range-notation": null,
+    "scss/dollar-variable-pattern": "^[a-z][a-z0-9-]*$"
+  },
+  "overrides": [
+    {
+      "files": ["src/styles/reset/**/*.scss", "src/styles/base/**/*.scss"],
+      "rules": {
+        "selector-max-type": null,
+        "selector-class-pattern": null
+      }
+    }
+  ]
+}

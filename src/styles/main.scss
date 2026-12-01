@@ -1,0 +1,41 @@
+@layer base, layout, components, utilities;
+
+@use 'utils/variables' as *;
+@use 'utils/mixins' as *;
+
+@layer base {
+  @use 'base/reset';
+  @use 'base/base';
+}
+
+@layer layout {
+  @use 'layout/grid';
+}
+
+@layer components {
+  @use 'components/header';
+  @use 'components/hero';
+  @use 'components/menu';
+  @use 'components/nav';
+  @use 'components/section-title';
+  @use 'components/recommended';
+  @use 'components/product-card';
+  @use 'components/categories';
+  @use 'components/category';
+  @use 'components/button';
+  @use 'components/benefits';
+  @use 'components/contacts';
+  @use 'components/field';
+  @use 'components/footer';
+}
+
+@layer utilities {
+  @use 'utils/helpers';
+}
+
+@layer components {
+  @use 'components/header';
+  @use 'components/hero';
+  @use 'components/menu';
+  @use 'components/nav';
+}
