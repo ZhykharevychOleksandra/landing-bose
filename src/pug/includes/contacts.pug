@@ -1,0 +1,50 @@
+section#contacts.contacts
+  .container
+    h2.section-title Contact us
+
+    .contacts__inner
+      form.contacts__form(action='#', method='post')
+        label.visually-hidden(for='contact-name') Name
+        input#contact-name.field(
+          type='text',
+          name='name',
+          placeholder='Name',
+          autocomplete='name',
+          required
+        )
+
+        label.visually-hidden(for='contact-email') Email
+        input#contact-email.field(
+          type='email',
+          name='email',
+          placeholder='Email',
+          autocomplete='email',
+          required
+        )
+
+        label.visually-hidden(for='contact-message') Message
+        textarea#contact-message.field.field--textarea(
+          name='message',
+          placeholder='Message',
+          required
+        )
+
+        button.button.contacts__submit(type='submit') Send
+
+      .contacts__info
+        .contacts__item
+          p.contacts__label Phone
+          a.contacts__value(href='tel:+12345555555') +1 234 555-55-55
+
+        .contacts__item
+          p.contacts__label Email
+          a.contacts__value(href='mailto:hello@miami.com') hello@miami.com
+
+        .contacts__item
+          p.contacts__label Address
+          a.contacts__value(href='https://google.com', target='_blank', rel='noopener noreferrer')
+            | 400 first ave.
+            br
+            | suite 700
+            br
+            | Minneapolis, MN 55401

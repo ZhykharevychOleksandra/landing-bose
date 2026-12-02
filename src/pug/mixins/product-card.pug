@@ -1,0 +1,13 @@
+mixin product-card(product)
+  article.product-card.recommended__item
+    .product-card__photo-wrapper
+      img.product-card__photo(
+        src=product.img,
+        alt=product.title,
+        width='324',
+        height='320',
+        loading='lazy'
+      )
+    h3.product-card__title= product.title
+    p.product-card__category= product.category
+    p.product-card__price= product.price

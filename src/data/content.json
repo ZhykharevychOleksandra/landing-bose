@@ -1,1 +1,58 @@
-{}
+{
+  "nav": [
+    { "label": "Home", "href": "#home" },
+    { "label": "Recommended", "href": "#recommended" },
+    { "label": "Categories", "href": "#categories" },
+    { "label": "How to buy", "href": "#benefits" },
+    { "label": "Contacts", "href": "#contacts" }
+  ],
+  "products": [
+    {
+      "img": "images/image2.png",
+      "title": "Bose portable Smart speaker",
+      "category": "Smart home",
+      "price": "$ 399.00"
+    },
+    {
+      "img": "images/image3.png",
+      "title": "SoundLink Flex Bluetooth speaker",
+      "category": "Portable bluetooth",
+      "price": "$ 149.00"
+    },
+    {
+      "img": "images/image4.png",
+      "title": "SoundLink Color Bluetooth speaker II",
+      "category": "Portable bluetooth",
+      "price": "$ 129.00"
+    }
+  ],
+  "categories": [
+    {
+      "title": "Headphones & earbuds",
+      "photos": [
+        { "src": "images/image5.jpg", "type": "wide", "w": 672 },
+        { "src": "images/image6.png", "type": "square", "w": 324 }
+      ]
+    },
+    {
+      "title": "Speakers",
+      "photos": [
+        { "src": "images/image7.png", "type": "wide", "w": 672 },
+        { "src": "images/image8.png", "type": "square", "w": 324 }
+      ]
+    },
+    {
+      "title": "Audio sunglasses",
+      "photos": [
+        { "src": "images/image9.png", "type": "square", "w": 324 },
+        { "src": "images/image10.jpg", "type": "wide", "w": 672 }
+      ]
+    }
+  ],
+  "benefits": [
+    "Free 2-day shipping and returns",
+    "90-day risk-free trial",
+    "World class customer service",
+    "My Bose account management"
+  ]
+}
