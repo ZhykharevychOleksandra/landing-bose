@@ -24,8 +24,13 @@
       border-color: var(--color-border-input);
     }
 
-    &:focus {
+    &:focus-visible,
+    &:not(:placeholder-shown) {
       border-color: var(--color-border-active);
+    }
+
+    &:user-invalid {
+      border-color: #eb5757;
     }
 
     &--textarea {
