@@ -26,7 +26,7 @@ function pugPlugin() {
 }
 
 export default defineConfig({
-  base: './',
+  base: '/landing-bose/',
   plugins: [pugPlugin()],
   css: { preprocessorOptions: { scss: { api: 'modern-compiler' } } },
   build: { cssMinify: true },
