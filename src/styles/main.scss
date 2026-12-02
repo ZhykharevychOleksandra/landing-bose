@@ -1,4 +1,4 @@
-@layer reset, base, layout, components, utilities;
+@use 'abstracts/layers';
 @use 'reset/reset';
 @use 'base/base';
 @use 'layout/grid';

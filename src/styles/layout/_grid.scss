@@ -1,5 +1,5 @@
-@use '../utils/variables' as *;
-@use '../utils/mixins' as *;
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
 
 @layer layout {
   .container {

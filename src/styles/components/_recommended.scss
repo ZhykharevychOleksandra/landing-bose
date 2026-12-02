@@ -1,0 +1,41 @@
+@use '../abstracts/mixins' as *;
+
+@layer components {
+  .recommended {
+    padding: 96px 0;
+
+    @include on-tablet {
+      padding: 120px 0;
+    }
+
+    &__title {
+      margin: 0 0 48px;
+
+      @include on-tablet {
+        margin-bottom: 64px;
+      }
+    }
+
+    &__products {
+      @include page-grid;
+
+      row-gap: 40px;
+
+      @include on-desktop {
+        row-gap: 0;
+      }
+    }
+
+    &__item {
+      grid-column: 1 / -1;
+
+      @include on-tablet {
+        grid-column: 2 / 6;
+      }
+
+      @include on-desktop {
+        grid-column: span 4;
+      }
+    }
+  }
+}
