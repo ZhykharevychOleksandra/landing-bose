@@ -26,3 +26,19 @@
 - `contacts` — секція зворотного зв'язку та контактної інформації
 - `field` — поле вводу форми та текстова область (`--textarea`)
 - `footer` — нижній повноширинний банер сторінки
+
+## Перевірка якості
+
+### W3C Validator
+
+![W3C Validator](./screenshots/verification_of_results_1.png)
+
+### PageSpeed Insights
+
+- **Mobile:** ![PageSpeed Mobile](./screenshots/verification_of_results_2.1.png)
+- **Desktop:** ![PageSpeed Desktop](./screenshots/verification_of_results_2.2.png)
+
+### PerfectPixel
+
+- **Mobile / Tablet:** ![PerfectPixel 1](./screenshots/verification_of_results_3.1.png)
+- **Desktop:** ![PerfectPixel 2](./screenshots/verification_of_results_3.2.png)
