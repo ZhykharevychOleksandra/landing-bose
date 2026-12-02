@@ -1,33 +1,35 @@
 @use '../utils/mixins' as *;
 
-.hero {
-  &__waves {
-    width: 32px;
-    height: 38px;
-    margin-bottom: 16px;
-    color: var(--color-text-main);
+@layer components {
+  .hero {
+    &__waves {
+      width: 32px;
+      height: 38px;
+      margin-bottom: 16px;
+      color: var(--color-text-main);
 
-    @include on-tablet {
-      width: 64px;
-      height: 76px;
-      margin-bottom: 32px;
-    }
-  }
-
-  &__title {
-    font-size: 32px;
-    font-weight: 800;
-    font-style: italic;
-    line-height: 1;
-    letter-spacing: -1.5px;
-    color: var(--color-text-main);
-
-    @include on-tablet {
-      font-size: 40px;
+      @include on-tablet {
+        width: 64px;
+        height: 76px;
+        margin-bottom: 32px;
+      }
     }
 
-    @include on-desktop {
-      font-size: 48px;
+    &__title {
+      font-size: 32px;
+      font-weight: 800;
+      font-style: italic;
+      line-height: 1;
+      letter-spacing: -1.5px;
+      color: var(--color-text-main);
+
+      @include on-tablet {
+        font-size: 40px;
+      }
+
+      @include on-desktop {
+        font-size: 48px;
+      }
     }
   }
 }

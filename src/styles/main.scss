@@ -1,32 +1,19 @@
-@use 'sass:meta';
-@use 'utils/variables' as *;
-@use 'utils/mixins' as *;
-@layer base, layout, components, utilities;
-
-@layer base {
-  @include meta.load-css('base/reset');
-  @include meta.load-css('base/base');
-}
-
-@layer layout {
-  @include meta.load-css('layout/grid');
-}
-
-@layer components {
-  @include meta.load-css('components/header');
-  @include meta.load-css('components/hero');
-  @include meta.load-css('components/menu');
-  @include meta.load-css('components/nav');
-  @include meta.load-css('components/section-title');
-  @include meta.load-css('components/product-card');
-  @include meta.load-css('components/category');
-  @include meta.load-css('components/button');
-  @include meta.load-css('components/benefits');
-  @include meta.load-css('components/contacts');
-  @include meta.load-css('components/field');
-  @include meta.load-css('components/footer');
-}
-
-@layer utilities {
-  @include meta.load-css('utils/helpers');
-}
+@layer reset, base, layout, components, utilities;
+@use 'reset/reset';
+@use 'base/base';
+@use 'layout/grid';
+@use 'components/header';
+@use 'components/hero';
+@use 'components/menu';
+@use 'components/nav';
+@use 'components/section-title';
+@use 'components/recommended';
+@use 'components/product-card';
+@use 'components/categories';
+@use 'components/category';
+@use 'components/button';
+@use 'components/benefits';
+@use 'components/contacts';
+@use 'components/field';
+@use 'components/footer';
+@use 'utilities/helpers';

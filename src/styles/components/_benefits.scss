@@ -1,55 +1,57 @@
 @use '../utils/mixins' as *;
 
-.benefits {
-  padding-top: 96px;
-
-  @include on-tablet {
-    padding-top: 120px;
-  }
-
-  &__inner {
-    @include page-grid;
-  }
-
-  &__title {
-    grid-column: 1 / -1;
-    margin-bottom: 32px;
+@layer components {
+  .benefits {
+    padding-top: 96px;
 
     @include on-tablet {
-      grid-column: 1 / 4;
-      margin-bottom: 0;
+      padding-top: 120px;
     }
 
-    @include on-desktop {
-      grid-column: 1 / 6;
-    }
-  }
-
-  &__content {
-    grid-column: 1 / -1;
-
-    @include on-tablet {
-      grid-column: 4 / -1;
+    &__inner {
+      @include page-grid;
     }
 
-    @include on-desktop {
-      grid-column: 6 / -1;
+    &__title {
+      grid-column: 1 / -1;
+      margin-bottom: 32px;
+
+      @include on-tablet {
+        grid-column: 1 / 4;
+        margin-bottom: 0;
+      }
+
+      @include on-desktop {
+        grid-column: 1 / 6;
+      }
     }
-  }
 
-  &__list {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-    margin-bottom: 40px;
-    font-size: 16px;
-    font-weight: 700;
-    line-height: 1.4;
-  }
+    &__content {
+      grid-column: 1 / -1;
 
-  &__description {
-    font-size: 16px;
-    font-weight: 400;
-    line-height: 1.68;
+      @include on-tablet {
+        grid-column: 4 / -1;
+      }
+
+      @include on-desktop {
+        grid-column: 6 / -1;
+      }
+    }
+
+    &__list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 40px;
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+
+    &__description {
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 1.68;
+    }
   }
 }

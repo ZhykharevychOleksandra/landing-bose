@@ -1,26 +1,28 @@
 @use '../utils/variables' as *;
 
-:root {
-  --font-main: #{$font-family-base};
-  --color-text-main: #{$color-text-main};
-  --color-text-muted: #{$color-text-muted};
-  --color-text-label: #{$color-text-label};
-  --color-bg-main: #{$color-bg-main};
-  --color-bg-menu: #{$color-bg-menu};
-  --color-bg-input: #{$color-bg-input};
-  --color-border-input: #{$color-border-input};
-  --color-border-active: #{$color-border-active};
-  --color-btn-pressed: #{$color-btn-pressed};
-}
+@layer base {
+  :root {
+    --font-main: #{$font-family-base};
+    --color-text-main: #{$color-text-main};
+    --color-text-muted: #{$color-text-muted};
+    --color-text-label: #{$color-text-label};
+    --color-bg-main: #{$color-bg-main};
+    --color-bg-menu: #{$color-bg-menu};
+    --color-bg-input: #{$color-bg-input};
+    --color-border-input: #{$color-border-input};
+    --color-border-active: #{$color-border-active};
+    --color-btn-pressed: #{$color-btn-pressed};
+  }
 
-.page {
-  font-family: var(--font-main);
-  font-size: 16px;
-  line-height: 1.4;
-  color: var(--color-text-main);
-  background-color: var(--color-bg-main);
+  .page {
+    font-family: var(--font-main);
+    font-size: 16px;
+    line-height: 1.4;
+    color: var(--color-text-main);
+    background-color: var(--color-bg-main);
 
-  &:has(.menu:target) {
-    overflow: hidden;
+    &:has(.menu:target) {
+      overflow: hidden;
+    }
   }
 }
